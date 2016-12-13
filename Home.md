@@ -5,5 +5,5 @@ After a discussion with my team colleagues, we decided to choose **Botaniq** pro
 Team:
 * Colban S. Mihai
 * Gutanu P. Petronel
-* Daija C. Theodor Razvan
+* Dabija C. Theodor Razvan
 
